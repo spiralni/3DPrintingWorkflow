@@ -1,0 +1,22 @@
+# Pipeline output
+jobs/
+*_views/
+resin-60mm/
+
+# Local runtimes and downloaded weights
+.photo-runtime/
+.resin-runtime/
+.vision-runtime/
+TripoSR/
+
+# Input images and generated meshes
+models/
+*.stl
+*.npz
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Local tool settings
+.claude/settings.local.json

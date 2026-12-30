@@ -1,0 +1,14 @@
+-r requirements.txt
+torch>=2.6
+einops>=0.7
+onnxruntime>=1.18
+imageio
+PyYAML
+filelock
+packaging
+regex
+requests
+tqdm
+safetensors>=0.4.1
+fsspec
+typing-extensions

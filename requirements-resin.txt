@@ -1,0 +1,4 @@
+-r requirements.txt
+mcp>=1.9.3,<2
+manifold3d==4.0.0
+shapely>=2.1

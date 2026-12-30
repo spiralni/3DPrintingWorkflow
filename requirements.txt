@@ -1,0 +1,5 @@
+numpy
+Pillow>=10
+trimesh>=4
+scipy>=1.13
+scikit-image>=0.24
